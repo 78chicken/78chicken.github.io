@@ -1,6 +1,6 @@
 ---
-title: "OptimAI Docker 掛機教學：部署 OP-Stack 節點，賺取去中心化 AI 網絡 OPI 代幣"
-date: 2025-03-31
+title: "OptimAI Docker 掛機教學：部署 OP-Stack 節點，賺取去中心化 AI 網絡 OPI 代幣(已終止)"
+date: 2026-11-29
 categories: [bot]
 tags: [Docker, 網路賺錢, 掛機, 被動收入, AI, 去中心化, Optimism, Layer2, DePIN, OPI]
 description: "OptimAI 是一個基於 OP-Stack 的 Layer2 DePIN 平台。本教學提供 OptimAI 完整的 Docker 掛機部署步驟，教你如何獲取複雜的 Token 與 Payload，參與去中心化 AI 計算網絡，輕鬆賺取 OPI 代幣獎勵，掌握 Web3 DePIN 被動收入機會。"
@@ -10,6 +10,8 @@ lang: zh-TW
 ---
 
 ![OptimAI 封面圖](/assets/images/bot/optimai/banner.webp)
+> 📢 **【更新通知】**
+> 11.29 蠻久前已不能掛,補上更新,資源留給別的
 
 [OptimAI Network](https://optimai.network/) 是一個基於 OP-Stack 的 Layer2 區塊鏈平台，專為生成式 AI（GenAI）代理提供支持，結合了去中心化物理基礎設施網絡（DePIN）與強化學習（RLHF）技術，致力於推動 AI 的下一波創新。
 
