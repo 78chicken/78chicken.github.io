@@ -1,7 +1,7 @@
 ---
 title: "Traffmonetizer Docker 掛機教學：穩定分享頻寬，自動賺取 USDT 被動收入"
 description: "Traffmonetizer 是長期穩定的閒置頻寬分享平台。本教學提供完整的 Docker 掛機指令，教你如何快速部署節點，全自動賺取 USDT/美金被動收入。了解註冊流程與設置步驟，輕鬆將閒置網路轉換為穩定收益。"
-date: 2024-10-23
+date: 2026-12-05
 categories: [bot]
 tags: [Docker, 網路賺錢, 掛機, USDT, 被動收入, 頻寬分享, Traffmonetizer, 穩定收益]
 image: /assets/images/bot/traffmonetizer/banner.webp
@@ -12,6 +12,9 @@ lang: zh-TW
 ![Traffmonetizer 封面圖](/assets/images/bot/traffmonetizer/banner.webp)
 
 **Traffmonetizer** 是一個穩定運作多年的掛機賺錢平台，透過分享你閒置的網路頻寬來換取美金收入，支援多平台與 Docker 部署，是許多掛機族的長期選擇。
+> 📢 **【更新通知】**  
+> 12.5 官方主機疑似受到攻擊,要求使用者更換TOKEN跟錢包地址  
+![Traffmonetizer 01](/assets/images/bot/traffmonetizer/img_1.webp)
 
 ---
 
