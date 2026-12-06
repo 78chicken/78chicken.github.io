@@ -1,7 +1,6 @@
 ---
 title: "NodePay Docker 掛機教學(已終止)"
-date: 2025-07-25
-updated: 2025-07-25
+date: 2026-12-06
 categories: [bot]
 tags: [Docker, 網路賺錢, 掛機, 虛擬貨幣, 空投, 被動收入, NodePay, 去中心化AI, 頻寬分享]
 description: "NodePay 是一個去中心化 AI 訓練平台，用戶可透過 Docker 部署節點並分享閒置頻寬，自動掛機賺取 NodePay Points（未來潛在空投）。本教學提供最新的 Docker 運行指令與 token 獲取方式，輕鬆參與區塊鏈 AI 生態，打造低門檻被動收入。"
@@ -11,8 +10,8 @@ lang: zh-TW
 ---
 ![NodePay 封面圖](/assets/images/bot/nodepay/banner.webp)
 > 📢 **【更新通知】**
->
-> 版本更新，更新到2.4.2
+> 12.06 感謝bertybassett告知, NodePay又空投了,領取資格在此[連結](https://claim.nodeplay.com), 但機掰雞基本上沒在使用NodePay了,所以也不確定是否能收到 
+
 
 Nodepay 提供了一個低門檻的方式，讓用戶可以在無需高性能設備的情況下，參與到區塊鏈生態中，並支持 AI 和數據密集型需求。
 
