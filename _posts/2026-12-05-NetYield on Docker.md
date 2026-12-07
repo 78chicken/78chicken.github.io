@@ -69,24 +69,14 @@ API Key 等同裝置的連線憑證，請勿公開貼上或提交到程式碼倉
 先將 `YOUR_API_KEY` 替換成 Dashboard 的 Provider API Key：
 
 ```bash
-docker pull netyield/peer-client:latest
-
 docker run -d \
   --name netyield \
   --restart unless-stopped \
-  --hostname netyield-docker \
   -e NETYIELD_API_KEY=YOUR_API_KEY \
   -v netyield-data:/var/lib/netyield \
   --read-only --tmpfs /tmp:size=16m,mode=1777 \
-  --cap-drop ALL --security-opt no-new-privileges:true \
-  --log-opt max-size=10m --log-opt max-file=3 \
-  netyield/peer-client:latest
-```
-
-查看啟動記錄：
-
-```bash
-docker logs --tail 100 -f netyield
+  --cap-drop ALL --security-opt no-new-privileges:true \  
+  docker.io/netyield/peer-client:latest
 ```
 
 `netyield-data` volume 會保留裝置身分資料。若要部署多台裝置，請替每台使用不同的 volume；不要共用同一份裝置身分。
