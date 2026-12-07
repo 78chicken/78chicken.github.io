@@ -82,7 +82,7 @@ docker run -d \
   --cap-add NET_ADMIN \
   --name myst \
   --restart unless-stopped \
-  -p 127.0.0.1:4449:4449 \
+  -p 4449:4449 \
   -v myst-data:/var/lib/mysterium-node \
   docker.io/mysteriumnetwork/myst:latest \
   service --agreed-terms-and-conditions
