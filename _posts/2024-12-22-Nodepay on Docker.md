@@ -9,7 +9,8 @@ written_by: 機掰雞
 lang: zh-TW
 ---
 ![NodePay 封面圖](/assets/images/bot/nodepay/banner.webp)
-> 📢 **【更新通知】**
+> 📢 **【更新通知】**  
+> 12.16 bertybassett55反饋是無法領出的博弈代幣,果然沒有期待沒有傷害  
 > 12.06 感謝bertybassett告知, NodePay又空投了,領取資格在此[連結](https://claim.nodeplay.com), 但機掰雞基本上沒在使用NodePay了,所以也不確定是否能收到 
 
 
